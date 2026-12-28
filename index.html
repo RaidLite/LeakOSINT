@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LeakOSINT</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@codedgar/puppertino@2.0.0/dist/css/puppertino.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="p-type p-auto-dark-mode">
+<header>
+  <div class="brand"><span class="dot"></span>LeakOSINT</div>
+  <input type="search" id="search" placeholder="Поиск по названию / описанию...">
+  <select id="tagFilter"><option value="">Все теги</option></select>
+  <select id="countryFilter"><option value="">Все страны</option></select>
+  <select id="sortBy">
+    <option value="records-desc">Записей ↓</option>
+    <option value="records-asc">Записей ↑</option>
+    <option value="name">Название А–Я</option>
+    <option value="name-desc">Название Я–А</option>
+    <option value="year-desc">Год ↓</option>
+    <option value="year-asc">Год ↑</option>
+    <option value="fields-desc">Полей ↓</option>
+    <option value="fields-asc">Полей ↑</option>
+    <option value="countries-desc">Стран ↓</option>
+    <option value="countries-asc">Стран ↑</option>
+    <option value="tags-desc">Тегов ↓</option>
+    <option value="tags-asc">Тегов ↑</option>
+    <option value="date-desc">Дата ↓</option>
+    <option value="date-asc">Дата ↑</option>
+  </select>
+  <label class="flag"><input type="checkbox" id="tagSort">По тегу</label>
+</header>
+<div class="toolbar">
+  <span id="stats">Загрузка...</span>
+</div>
+<main id="grid" class="grid"></main>
+<div class="pagination" id="pagination"></div>
+<div class="modal" id="modal"></div>
+<script src="leakosint.js"></script>
+<script src="logic.js"></script>
+</body>
+</html>
